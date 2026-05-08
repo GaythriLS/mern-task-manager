@@ -1,0 +1,10 @@
+{
+  "name": "mern-task-manager",
+  "version": "1.0.0",
+  "description": "Full Stack MERN Personal Task Manager",
+  "scripts": {
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "install-all": "cd server && npm install && cd ../client && npm install"
+  }
+}
